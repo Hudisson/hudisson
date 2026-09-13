@@ -47,17 +47,8 @@ MVP de um encurtador de URLs em PHP com Laravel 12, aplicando Service Layer, Rep
 
 ***
 
-### 📊 GitHub Stats
-
-![Estatísticas do GitHub de Hudisson](https://github-readme-stats.vercel.app/api?username=hudisson&show_icons=true&theme=default&hide_border=true)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=hudisson&layout=compact&hide_border=true)
-
-***
-
 ### Languages
 🇧🇷 Portuguese (Native)
-
-🇺🇸 English (Basic)
 
 ***
 
