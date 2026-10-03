@@ -47,9 +47,6 @@ MVP de um encurtador de URLs em PHP com Laravel 12, aplicando Service Layer, Rep
 
 ***
 
-### Languages
-🇧🇷 Portuguese (Native)
-
 ***
 
 ### 📫 Contato
