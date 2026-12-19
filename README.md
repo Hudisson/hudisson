@@ -4,7 +4,7 @@
 
 📍 Maceió (AL), Brasil · 🎓 Estudante de Ciência da Computação na Estácio
 
-> 🔭 **Busco uma oportunidade de estágio ou de Desenvolvedor Júnior em PHP ou Java, em trabalho remoto.**
+> 🔭 **Busco uma oportunidade de estágio ou de Desenvolvedor Júnior em PHP ou Java, em trabalho presencial ou remoto.**
 
 Aprendo construindo projetos completos: APIs REST com autenticação, banco de dados, Docker e testes — e também os fundamentos por trás deles, como estruturas de dados e o funcionamento interno de um banco de dados.
 
