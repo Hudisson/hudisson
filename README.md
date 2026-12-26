@@ -94,6 +94,6 @@ Interface em Angular que consome a API do Avisa-me: dashboard com resumo visual,
 ## Contato
 
 - **LinkedIn:** [linkedin.com/in/hudisson-xavier](https://www.linkedin.com/in/hudisson-xavier)
-- **E-mail:** [hudissonxavier@gmail.com](mailto:contatohudissonxavier@gmail.com)
+- **E-mail:** [contatohudissonxavier@gmail.com](mailto:contatohudissonxavier@gmail.com)
 
 Aberto a oportunidades de estágio e de Desenvolvedor Júnior em PHP ou Java — e a conversar sobre os projetos acima.
