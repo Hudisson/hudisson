@@ -15,7 +15,7 @@ Aprendo construindo projetos completos: APIs REST com autenticação, banco de d
 - Trabalho principalmente com **PHP/Laravel** e **Java/Spring Boot**, com **MySQL, Docker e autenticação JWT**
 - Tenho interesse em **arquitetura de software, APIs REST e boas práticas** de desenvolvimento
 - Estudo **estruturas de dados, algoritmos e sistemas de banco de dados** na prática, implementando as estruturas em vez de só usar as funções prontas
- <!--  - Atualmente construo o **Local Drive**, um sistema de arquivos multiusuário inspirado em serviços como o Google Drive e o Microsoft OneDrive (Angular, Spring Boot, MySQL e Redis), ainda em desenvolvimento -->
+- Atualmente construo o **Local Drive**, um sistema de arquivos multiusuário inspirado em serviços como o Google Drive e o Microsoft OneDrive (Angular, Spring Boot, MySQL e Redis), **ainda em desenvolvimento**
 
 ---
 
@@ -94,6 +94,6 @@ Interface em Angular que consome a API do Avisa-me: dashboard com resumo visual,
 ## Contato
 
 - **LinkedIn:** [linkedin.com/in/hudisson-xavier](https://www.linkedin.com/in/hudisson-xavier)
-- **E-mail:** [hudissonxavier@gmail.com](mailto:hudissonxavier@gmail.com)
+- **E-mail:** [hudissonxavier@gmail.com](mailto:contatohudissonxavier@gmail.com)
 
 Aberto a oportunidades de estágio e de Desenvolvedor Júnior em PHP ou Java — e a conversar sobre os projetos acima.
